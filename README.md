@@ -119,4 +119,4 @@ permitted without their prior written authorisation.
 
 Carried out at and supported by **NEAC Industry** (Caen, France), which provided access to
 the operational vessel. Dataset acquisition supported by **Marc-Antoine Gambin** and
-**Inna Alliot **.
+**Inna Alliot**.
