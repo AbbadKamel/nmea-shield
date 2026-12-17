@@ -13,8 +13,8 @@
 >
 > The NMEA 2000 dataset was collected aboard an operational vessel provided by NEAC
 > Industry, with dataset acquisition supported by **Marc-Antoine Gambin**
-> (marc-antoine.gambin@neac-industry.com) and **Lionnel Mesnil**
-> (lionnel.mesnil@neac-industry.fr).
+> (marc-antoine.gambin@neac-industry.com) and **Inna Alliot**
+> (inna.alliot@neac-industry.fr).
 
 ---
 
